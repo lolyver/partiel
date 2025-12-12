@@ -1,3 +1,5 @@
 # Introduction
 
-Ceci est une documentation simple. Vous devez compléter ce fichier dans un ticket.
+Git permet de versionner le code source
+Git facilite le travail collaboratif
+Git conserve l’historique complet des modifications
