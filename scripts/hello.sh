@@ -1,3 +1,4 @@
 #!/usr/bin/env bash
 
-echo "Hello World"
+echo "Bonjour !"
+echo "bienvenue dans le tp git"
